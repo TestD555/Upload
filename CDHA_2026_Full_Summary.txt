@@ -1,0 +1,376 @@
+
+CDHA NATIONAL LIST OF SERVICE CODES (2026) — HIGH LEVEL SUMMARY
+===============================================================
+
+1. OVERVIEW
+-----------
+The CDHA (Canadian Dental Hygienists Association) service codes are a structured
+billing and treatment classification framework used for dental hygiene services,
+insurance claims, treatment tracking, and clinical documentation.
+
+The code system is hierarchical and grouped by treatment categories.
+
+------------------------------------------------------------
+
+2. MAIN STRUCTURE OF CDHA CODES
+-------------------------------
+
+Example:
+00511
+
+Breakdown:
+- 00 = General dental hygiene domain
+- 5  = Major treatment group
+- 10 = Procedure family
+- 1  = Variant / time unit
+
+The system follows:
+- Range-based grouping
+- Procedure family grouping
+- Time-unit logic
+
+------------------------------------------------------------
+
+3. MAJOR PROCEDURE GROUPS
+-------------------------
+
+A. DIAGNOSTIC & IMAGING (00000–00499)
+Includes:
+- Photos/videos
+- Lab tests
+- Caries testing
+- Study models
+- Impressions
+- Oral cancer testing
+- Non-ionizing scans
+
+Examples:
+00270 Visual Imaging
+00300 Tests/Lab
+00340 Caries Scanning
+00400 Study Models
+
+Purpose:
+- Diagnosis
+- Evidence gathering
+- Treatment planning
+
+------------------------------------------------------------
+
+B. PERIODONTAL TREATMENT (00500 SERIES)
+Includes:
+- Debridement
+- Root planing
+- Stain removal
+- Irrigation
+- Curettage
+- Chemotherapeutic therapy
+
+Examples:
+00510 Debridement
+00520 Root Planing
+00530 Stain Removal
+00570 Gingival Curettage
+
+Important:
+Most of these are TIME-BASED procedures.
+
+------------------------------------------------------------
+
+C. ADDITIONAL ORAL HEALTH SERVICES (00600 SERIES)
+Includes:
+- Sealants
+- Fluoride
+- Whitening
+- Desensitization
+- Sports guards
+- Temporary restorations
+- Resin infiltration
+
+Examples:
+00601 Sealants
+00610 Fluoride
+00640 Desensitization
+00650 Whitening in office
+00660 Whitening at home
+
+------------------------------------------------------------
+
+D. ORAL PAIN MANAGEMENT (00700 SERIES)
+Includes:
+- Electronic anesthesia
+- Local anesthesia
+- Nitrous oxide sedation
+
+Examples:
+00710 Electronic anesthesia
+00720 Local anesthesia
+00740 Nitrous oxide sedation
+
+------------------------------------------------------------
+
+E. EDUCATION & HABIT MODIFICATION (00800 SERIES)
+Includes:
+- Diet counselling
+- Tobacco cessation
+- Oral self-care
+- Group education
+
+Examples:
+00810 Diet counselling
+00820 Tobacco cessation
+00840 Oral self-care
+
+------------------------------------------------------------
+
+F. OUTCOME EVALUATION & CASE MANAGEMENT (00900 SERIES)
+Includes:
+- Re-evaluation
+- Case presentation
+- Mobile dental hygiene services
+- Exceptional client management
+- Consultation
+- Missed appointments
+- Lab and expense services
+
+Examples:
+00910 Re-evaluation
+00950 Mobile services
+00960 Exceptional client
+00970 Consultation
+
+------------------------------------------------------------
+
+G. OROFACIAL MYOFUNCTIONAL THERAPY (05000 SERIES)
+Includes:
+- Jaw dysfunction assessment
+- Tongue posture disorders
+- Swallowing dysfunction
+- Orofacial muscle therapy
+- Audio/video therapy
+
+Examples:
+05001 Assessment
+05010 Therapy
+05020 Virtual therapy
+
+------------------------------------------------------------
+
+H. AUDIO/VIDEO APPOINTMENTS (05300 SERIES)
+Virtual treatment and counselling.
+
+Includes:
+- Tobacco counselling
+- Oral self-examination
+- Virtual self-care
+- Virtual case planning
+- Emergency assessment
+
+Examples:
+05300 Tobacco counselling
+05310 Oral self-examination
+05340 Treatment planning
+05380 Emergency assessment
+
+------------------------------------------------------------
+
+4. IMPORTANT CODE PATTERNS
+---------------------------
+
+TIME UNIT LOGIC
+---------------
+Common ending pattern:
+
+1 = One unit
+2 = Two units
+3 = Three units
+4 = Four units
+5 = Five units
+6 = Six units
+7 = Half unit
+9 = Additional unit over limit
+
+This pattern repeats across multiple categories.
+
+------------------------------------------------------------
+
+LAB & EXPENSE MODIFIERS
+-----------------------
++Lab = Laboratory cost
++E   = Additional expense/material cost
+
+------------------------------------------------------------
+
+5. CLINICAL DEPENDENCY LOGIC
+----------------------------
+
+Many procedures require:
+- assessment
+- diagnosis
+- imaging
+- previous therapy
+- supporting evidence
+
+Claims should form a logical treatment journey.
+
+Example:
+Assessment -> Imaging -> Therapy -> Re-evaluation
+
+------------------------------------------------------------
+
+6. HOW TO USE CDHA FOR FRAUD DETECTION
+--------------------------------------
+
+The CDHA structure is excellent for:
+- rule-based fraud detection
+- anomaly detection
+- provider profiling
+- sequence analysis
+- graph/network fraud analysis
+
+------------------------------------------------------------
+
+7. COMMON FRAUD TYPES
+---------------------
+
+A. TIME INFLATION
+Examples:
+- Billing 90 minutes for 30-minute appointments
+- Excessive units billed daily
+
+B. PROCEDURE STACKING
+Examples:
+- Multiple overlapping procedures
+- Mutually exclusive procedures billed together
+
+C. MISSING PREREQUISITES
+Examples:
+- Root planing without assessment
+- Whitening without examination
+
+D. EXCESSIVE REPEAT BILLING
+Examples:
+- Same tooth repeatedly treated
+- Excessive fluoride applications
+- Frequent emergency claims
+
+E. PROVIDER OUTLIERS
+Examples:
+- Always billing max units
+- Very high sedation usage
+- Extremely high periodontal billing
+
+------------------------------------------------------------
+
+8. IMPORTANT FRAUD FEATURES
+---------------------------
+
+CLAIM LEVEL
+-----------
+- Total billed amount
+- Total time units
+- Number of procedures
+- Lab expense ratio
+- High-risk procedure count
+
+PROVIDER LEVEL
+--------------
+- Average units per visit
+- Whitening frequency
+- Sedation frequency
+- Root planing rate
+- Weekend billing rate
+
+PATIENT LEVEL
+-------------
+- Repeat procedures
+- Clinic hopping
+- Annual spend
+- High emergency frequency
+
+SEQUENCE FEATURES
+-----------------
+- Missing assessment
+- Missing diagnosis
+- Invalid treatment flow
+- Rapid repeat visits
+
+------------------------------------------------------------
+
+9. RECOMMENDED FRAUD DETECTION ARCHITECTURE
+-------------------------------------------
+
+Layer 1:
+Rule Engine
+- exclusions
+- impossible duration
+- repeat logic
+
+Layer 2:
+Anomaly Detection
+- Isolation Forest
+- Autoencoders
+- Outlier detection
+
+Layer 3:
+Sequence Analysis
+- treatment flow validation
+- missing prerequisite detection
+
+Layer 4:
+Graph Analysis
+- provider-patient networks
+- collusion detection
+- organized fraud patterns
+
+------------------------------------------------------------
+
+10. IMPORTANT INSIGHT
+---------------------
+
+CDHA is not just a billing code system.
+
+It is:
+- a clinical ontology
+- treatment workflow structure
+- behavioral treatment map
+
+The relationships between procedures are extremely valuable
+for building intelligent dental fraud detection systems.
+
+------------------------------------------------------------
+
+11. RECOMMENDED NEXT STEPS
+--------------------------
+
+A. Create Procedure Master Table
+Fields:
+- ProcedureCode
+- ProcedureName
+- Category
+- TimeBased
+- MaxUnits
+- RequiresAssessment
+- RequiresTooth
+- Cosmetic
+- HighFraudRisk
+- Telehealth
+- LabAllowed
+
+B. Build Rule Engine
+Examples:
+- impossible duration
+- repeat whitening
+- excessive fluoride
+- missing diagnosis
+
+C. Build Provider Risk Scoring
+
+D. Train ML Models
+- anomaly detection
+- suspicious claim prediction
+- provider risk ranking
+
+============================================================
+END OF SUMMARY
+============================================================
